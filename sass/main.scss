@@ -1,0 +1,35 @@
+//abstract
+@import "./abstract/variables";
+@import "./abstract/mixins";
+
+
+//vendors
+
+
+//base
+@import "./base/reset";
+@import "./base/typographies";
+
+//layout
+@import "./layout/departments";
+@import "./layout/header";
+@import"./layout/hero";
+@import "./layout/about";
+@import"./layout/doctor";
+@import"./layout/resources";
+@import "./layout/insurance";
+@import"./layout/qout";
+@import"./layout/footer";
+
+
+//components
+@import "./components/btns";
+@import "./components/titles";
+@import "./components/cardIcon";
+@import "./components/media"
+
+
+//pages
+
+
+//themes

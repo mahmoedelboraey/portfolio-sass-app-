@@ -1,0 +1,17 @@
+.title{
+
+    &__header{
+     font-weight:700 ;
+     font-size: $header-font-size;
+     color: $dark-font;
+     text-transform: capitalize;
+
+}
+    p{
+        color: $light-font;
+        font-size: $secondry-font-size;
+    }
+   
+}
+
+

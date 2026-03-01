@@ -1,0 +1,64 @@
+.qout{
+    background-color: #2d529f;
+    color: $bg-secondry;
+    padding: 10px 0;
+    .container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+    }
+}
+.qout__section{
+     position: relative;
+}
+// لما يضغط الموس يتغير 
+.qout__section:active{
+    cursor: pointer;
+}
+.qout__main i{
+        border: 1px solid rgb(255, 255, 255);
+        border-radius: 50%;
+        margin: 50px 0 ;
+        font-size: 40px;
+}
+.qout__author{
+    margin: 10px 0;
+    position: relative;
+}
+.qout__author::before {
+  content: "";
+  position: absolute;
+  top: -8px; 
+  left: 0;
+  width: 100%; 
+  height: 3px; 
+  background: white;
+
+}
+.qout__section::before {
+  content: "❝";
+  font-size: 50px;
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  color: rgb(255, 255, 255);
+}
+
+.qout__section::after {
+  content: "❞";
+  font-size: 50px;
+  position: absolute;
+  bottom: -50px;
+  right: -50px;
+  color: rgb(255, 253, 253);
+}
+.footer__Opening{
+  p{
+    span{
+      color: $bg-primary;
+    }
+  }
+}

@@ -1,0 +1,34 @@
+.depratments {
+    background-color: $bg-secondry;
+    padding: 50px 0;
+
+    &__cards-row {
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 60px;
+
+        .card-icon {
+            width:30%
+        }
+
+    }
+
+    &__btn {
+        display: flex;
+        justify-content: center;
+        margin-top: 60px;
+    }
+}
+@media only screen and (max-width: 600px) {
+     .depratments__cards-row {
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .depratments__cards-row .card-icon{
+        width: 50%;
+    }
+    // .depratments__btn{
+    //     text-align: center;
+    // }
+}

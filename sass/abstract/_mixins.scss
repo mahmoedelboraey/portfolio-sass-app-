@@ -1,0 +1,6 @@
+//functions == mixins
+@mixin hoverEffect($bgcolor, $color:$bg-primary) {
+    background-color: $bgcolor;
+    color: $color;
+    transition: 400ms;
+}

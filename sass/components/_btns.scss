@@ -1,0 +1,35 @@
+.btn {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: $main-font;
+    font-weight: 700;
+    font-size: $main-font-size;
+
+    &--primary {
+        background-color: transparent;
+        color:$secondry-color;
+        padding: 12px;
+        &:hover{
+            // color: $bg-primary;
+            // background-color: $primary-color;
+            @include hoverEffect($primary-color);
+        }
+    }
+
+    &--secondry {
+        background-color: $secondry-color;
+        color:  $bg-primary;
+        padding: 12px;
+    }
+
+    &--dark{
+        border: 2px solid $dark-font;
+        color: $dark-font;
+        padding: 10px 30px ;
+        &:hover{
+            // background-color: $dark-font;
+            // color: $bg-primary;\
+            @include hoverEffect($dark-font);
+        }
+    }
+}

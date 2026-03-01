@@ -1,0 +1,16 @@
+.insurance__section{
+    background-color: transparent;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.insurance__img{
+    border: 1px solid rgb(201, 197, 197);
+    padding: 30px;
+    flex-grow: 1;
+    margin-top: 20px;
+    img{
+        width: 100%;
+    }
+}
+

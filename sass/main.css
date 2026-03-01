@@ -1,0 +1,469 @@
+@charset "UTF-8";
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+.ma-space {
+  margin-top: 30px;
+}
+
+li {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 1070px;
+  margin: 20px auto;
+}
+
+.depratments {
+  background-color: #f7f7f7;
+  padding: 50px 0;
+}
+.depratments__cards-row {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 60px;
+}
+.depratments__cards-row .card-icon {
+  width: 30%;
+}
+.depratments__btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+@media only screen and (max-width: 600px) {
+  .depratments__cards-row {
+    display: flex;
+    flex-direction: column;
+  }
+  .depratments__cards-row .card-icon {
+    width: 50%;
+  }
+}
+.header__contacts {
+  background-color: #f7f7f7;
+  padding: 20px;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.header__nav__img {
+  width: 15%;
+}
+.header__nav__img img {
+  width: 100%;
+}
+.header__nav__menu {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+}
+
+.header__contacts__icon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 20px;
+}
+.header__contacts__icon i {
+  color: #008fe2;
+  margin: 0 10px;
+}
+
+.icon_border {
+  border-left: 1px solid rgb(201, 197, 197);
+}
+.icon_border p:hover {
+  background-color: transport;
+  color: #008fe2;
+  transition: 400ms;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 600px) {
+  .header__section, .header__nav, .header__nav__menu {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+.hero {
+  height: 650px;
+  background-image: url("../image/medical-slide-1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+}
+.hero .hero__section .hero__section__title, .hero .hero__section .hero__section__text {
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  font-size: 3.5em;
+}
+.hero .hero__section .hero__section__text {
+  font-size: 1.18125em;
+}
+.hero .hero__section .hero__section__text2 {
+  border-bottom: 1px solid white;
+}
+
+@media only screen and (max-width: 600px) {
+  .hero {
+    height: 60vh;
+  }
+}
+.about {
+  display: flex;
+  padding: 10px 0px;
+}
+
+.about__btn {
+  margin-top: 60px;
+}
+
+@media only screen and (max-width: 600px) {
+  .about {
+    display: flex;
+    flex-direction: column-reverse;
+    margin: 10px 0;
+  }
+}
+.doctor {
+  display: flex;
+  flex-wrap: wrap;
+}
+.doctor__section {
+  aspect-ratio: 16/9;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+.doctor__section .doctor__img img {
+  width: 100%;
+}
+.doctor__section .doctor__divid {
+  width: calc(25% - 20px);
+}
+.doctor__section .doctor__text {
+  margin-top: 10px;
+}
+.doctor__section .doctor__text p {
+  color: #777;
+}
+.doctor__section .doctor__text h3 {
+  color: #242424;
+  font-size: 21px;
+}
+.doctor__section .doctor__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.doctor__section .doctor__link:hover {
+  background-color: #0d6efd;
+  padding: 10px;
+}
+.doctor__section .doctor__link:hover p,
+.doctor__section .doctor__link:hover h3,
+.doctor__section .doctor__link:hover i {
+  color: white;
+}
+.doctor__section .doctor__link i {
+  font-size: 30px;
+}
+
+@media only screen and (max-width: 600px) {
+  .doctor__section {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .doctor__section .doctor__divid {
+    width: 100%;
+    margin: 20px 0px;
+  }
+}
+.Resources {
+  background-color: #f7f7f7;
+  padding: 20px 0px;
+}
+.Resources .title {
+  padding: 15px 0px;
+}
+.Resources .Resources_divid {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.Resources .Resources__main {
+  background-color: #ffffff;
+  width: 30%;
+}
+.Resources .Resources__main:hover {
+  box-shadow: 10px 10px 74px -15px rgba(0, 0, 0, 0.33);
+}
+.Resources .Resources__img img {
+  width: 100%;
+}
+.Resources .Resources__text {
+  padding: 10px 0px;
+  margin-left: 10px;
+}
+.Resources .Resources__text h2 {
+  color: #242424;
+  margin-bottom: 10px;
+}
+.Resources .Resources__text h2:hover {
+  color: #008fe2;
+}
+.Resources .Resources__text p {
+  color: #777;
+  font-size: 12px;
+}
+
+@media only screen and (max-width: 600px) {
+  .Resources_divid {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+  .Resources .Resources__main {
+    width: 54%;
+  }
+}
+.insurance__section {
+  background-color: transparent;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.insurance__img {
+  border: 1px solid rgb(201, 197, 197);
+  padding: 30px;
+  flex-grow: 1;
+  margin-top: 20px;
+}
+.insurance__img img {
+  width: 100%;
+}
+
+.qout {
+  background-color: #2d529f;
+  color: #f7f7f7;
+  padding: 10px 0;
+}
+.qout .container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.qout__section {
+  position: relative;
+}
+
+.qout__section:active {
+  cursor: pointer;
+}
+
+.qout__main i {
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 50%;
+  margin: 50px 0;
+  font-size: 40px;
+}
+
+.qout__author {
+  margin: 10px 0;
+  position: relative;
+}
+
+.qout__author::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: white;
+}
+
+.qout__section::before {
+  content: "❝";
+  font-size: 50px;
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  color: rgb(255, 255, 255);
+}
+
+.qout__section::after {
+  content: "❞";
+  font-size: 50px;
+  position: absolute;
+  bottom: -50px;
+  right: -50px;
+  color: rgb(255, 253, 253);
+}
+
+.footer__Opening p span {
+  color: #ffffff;
+}
+
+.footer {
+  background-color: #34383d;
+  padding: 15px;
+}
+.footer h3 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+.footer p {
+  color: #777;
+  margin-top: 10px;
+}
+
+.footer__section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 50px 0;
+}
+
+.footer__Emergency__phone {
+  font-size: 40px;
+}
+
+li i {
+  font-size: 25px;
+  padding: 5px;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+.footer__Social ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.face i:hover {
+  background-color: #3b5a9a;
+  color: #ffffff;
+  transition: 400ms;
+}
+
+.x i:hover {
+  background-color: #1aa9e1;
+  color: #ffffff;
+  transition: 400ms;
+}
+
+.linkedin i:hover {
+  background-color: #0073b2;
+  color: #ffffff;
+  transition: 400ms;
+}
+
+.copye-right p {
+  text-align: center;
+  padding: 10px 0;
+}
+
+@media only screen and (max-width: 600px) {
+  .footer__section {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+  }
+}
+.btn {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+}
+.btn--primary {
+  background-color: transparent;
+  color: #008fe2;
+  padding: 12px;
+}
+.btn--primary:hover {
+  background-color: #2d529f;
+  color: #ffffff;
+  transition: 400ms;
+}
+.btn--secondry {
+  background-color: #008fe2;
+  color: #ffffff;
+  padding: 12px;
+}
+.btn--dark {
+  border: 2px solid #242424;
+  color: #242424;
+  padding: 10px 30px;
+}
+.btn--dark:hover {
+  background-color: #242424;
+  color: #ffffff;
+  transition: 400ms;
+}
+
+.title__header {
+  font-weight: 700;
+  font-size: 30px;
+  color: #242424;
+  text-transform: capitalize;
+}
+.title p {
+  color: #777;
+  font-size: 16px;
+}
+
+.card-icon {
+  display: flex;
+}
+.card-icon__text {
+  margin-left: 16px;
+}
+.card-icon__text h3 {
+  color: #008fe2;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+}
+.card-icon__text p {
+  color: #777;
+}/*# sourceMappingURL=main.css.map */

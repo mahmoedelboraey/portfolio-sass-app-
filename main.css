@@ -1,0 +1,150 @@
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+.container {
+  width: 1070px;
+  margin: 0 auto;
+}
+
+.depratments {
+  background-color: #f7f7f7;
+  padding: 50px 0;
+}
+
+.depratments__cards-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: space-evenly;
+      -ms-flex-pack: space-evenly;
+          justify-content: space-evenly;
+  margin-top: 60px;
+}
+
+.depratments__cards-row .card-icon {
+  width: 30%;
+}
+
+.depratments__btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin-top: 60px;
+}
+
+.header__contacts {
+  background-color: #f7f7f7;
+  padding: 20px;
+}
+
+.header__nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 20px;
+}
+
+.header__nav__img {
+  width: 15%;
+}
+
+.header__nav__img img {
+  width: 100%;
+}
+
+.header__nav__menu {
+  width: 80%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.btn {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.btn--primary {
+  background-color: transparent;
+  color: #008fe2;
+  padding: 12px;
+}
+
+.btn--primary:hover {
+  background-color: #2d529f;
+  color: #ffffff;
+  -webkit-transition: 400ms;
+  transition: 400ms;
+}
+
+.btn--secondry {
+  background-color: #008fe2;
+  color: #ffffff;
+  padding: 12px;
+}
+
+.btn--dark {
+  border: 2px solid #242424;
+  color: #242424;
+  padding: 10px 30px;
+}
+
+.btn--dark:hover {
+  background-color: #242424;
+  color: #ffffff;
+  -webkit-transition: 400ms;
+  transition: 400ms;
+}
+
+.title__header {
+  font-weight: 700;
+  font-size: 30px;
+  color: #242424;
+  text-transform: capitalize;
+}
+
+.title p {
+  color: #777;
+  font-size: 16px;
+}
+
+.card-icon {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.card-icon__text {
+  margin-left: 16px;
+}
+
+.card-icon__text h3 {
+  color: #008fe2;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+}
+
+.card-icon__text p {
+  color: #777;
+}
+/*# sourceMappingURL=main.css.map */

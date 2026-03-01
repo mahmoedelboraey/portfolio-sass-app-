@@ -1,0 +1,36 @@
+.hero {
+    height: 650px;
+    background-image: url("../image/medical-slide-1.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    color: $bg-primary;
+    .hero__section {
+        .hero__section__title , .hero__section__text {
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: -0.05em;
+            line-height: 1.2;
+            text-transform: uppercase;
+            font-size: 3.5em;
+
+        }
+        .hero__section__text{
+            font-size: 1.18125em;
+        }
+        .hero__section__text2{
+            border-bottom: 1px solid white;
+        }
+    }
+}
+@media only screen and (max-width: 600px) {
+     .hero {
+         height: 60vh;
+    }
+}
+
+// .hero__section

@@ -1,0 +1,60 @@
+.footer{
+      background-color: #34383d;
+      padding: 15px;
+  
+    
+    h3{
+        color: $bg-primary;
+        margin-bottom: 20px;
+        font-size: 22px;
+    }
+    p{
+        color:$light-font;
+        margin-top: 10px;
+    }
+}
+.footer__section{
+    display: flex ;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.footer__Emergency__phone{
+    font-size: 40px;
+}
+
+li i{
+    // color: white;
+    font-size: 25px;
+    padding: 5px;
+    // border: 1px solid black;
+    // background-color: white;
+        color: #333333;
+    background-color: #ffffff;
+}
+.footer__Social ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.face i:hover{
+    @include hoverEffect( #3b5a9a)
+}
+.x i:hover{
+    @include hoverEffect(#1aa9e1)
+}
+.linkedin i:hover{
+    @include hoverEffect( #0073b2)
+}
+.copye-right p{
+    text-align: center;
+    padding: 10px 0;
+}
+@media only screen and (max-width: 600px) {
+     .footer__section {
+        display: flex;
+        flex-direction: column;
+        margin: 10px 0;
+      
+    }
+}
